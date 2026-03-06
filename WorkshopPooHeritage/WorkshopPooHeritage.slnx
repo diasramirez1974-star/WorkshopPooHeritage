@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../WorkshopPooHeritage.Backend/WorkshopPooHeritage.Backend.csproj" Id="d9c186c7-e540-4553-a628-4b2ca8b8dd87" />
+  <Project Path="../WorkshopPooHeritage.Frontend/WorkshopPooHeritage.Frontend.csproj" Id="9cadb82c-52a5-47a4-b185-e17204b2d725" />
+</Solution>
