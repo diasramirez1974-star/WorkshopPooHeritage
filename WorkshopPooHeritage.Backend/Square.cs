@@ -20,7 +20,7 @@ public class Square : GeometricFigure
     public double A 
     { 
         get => _a; 
-        set => _a = value; 
+        set => _a = ValidateA(value); 
     }
     // Methods
     public override double GetArea()
