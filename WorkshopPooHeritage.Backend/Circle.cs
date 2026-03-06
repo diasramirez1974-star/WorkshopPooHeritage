@@ -26,7 +26,7 @@ public class Circle : GeometricFigure
     
     public override double GetArea()
     {
-        return Math.PI * R * R; ;
+        return Math.PI * R * R; 
     }
 
     public override double GetPerimiter()
